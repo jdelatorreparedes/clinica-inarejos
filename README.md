@@ -1,11 +1,12 @@
 # Web de Clínica Inarejos
 
-Web informativa de una página para la consulta de fisioterapia Clínica Inarejos (Valencia). Es HTML y CSS, sin nada que instalar ni compilar.
+Tres propuestas de web para la consulta de fisioterapia Clínica Inarejos (Valencia). Es HTML, CSS y un poco de JavaScript, sin nada que instalar ni compilar.
 
-- `index.html`: todos los textos
-- `css/estilos.css`: colores, letra y diseño
-- `compartir.png`: imagen que aparece al compartir el enlace
-- `img/`: logotipo en vectorial (horizontal, vertical y vertical claro para fondos oscuros)
+- `index.html`: portada que enlaza a las tres propuestas
+- `version-1/`, `version-2/`, `version-3/`: el contenido de cada una
+- `css/`: `estilos.css` es la versión 1; el resto lleva el nombre de su versión
+- `js/version-3.js`: el movimiento de las letras de la versión 3
+- `img/`: logotipo en vectorial y vistas previas
 - `fonts/`: tipografías, con licencia SIL Open Font License
 
-El teléfono, la dirección y el horario aparecen varias veces en `index.html`. Al cambiarlos, busca y reemplaza todas las apariciones, incluido el bloque `application/ld+json`, que es el que leen los buscadores.
+Todas las páginas llevan `noindex` para que no salgan en buscadores mientras se elige. Hay que quitarlo de la versión definitiva.

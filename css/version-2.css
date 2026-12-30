@@ -1,0 +1,60 @@
+@font-face{font-family:"Brygada 1918";src:url(../fonts/brygada.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Karla;src:url(../fonts/karla.woff2) format("woff2");font-weight:200 800;font-display:swap}
+/* El azul es el del fondo original del logotipo */
+:root{--azul:#8ca2d3;--azul-claro:#e9eefa;--tinta:#14161b;--gris:#4a4f5e;--blanco:#fff;--serif:"Brygada 1918",Georgia,serif;--margen:clamp(1.25rem,6vw,6rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:light;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blanco);color:var(--tinta);font:400 1.125rem/1.65 Karla,system-ui,sans-serif}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:4px}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:9}
+.boton{display:inline-block;background:var(--tinta);color:#fff;text-decoration:none;font-weight:600;padding:1rem 2rem;border-radius:99px}
+.boton:hover{background:#343a4b}
+
+.portada{background:var(--azul);min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;text-align:center}
+.portada nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2.25rem;padding:1.25rem var(--margen)}
+.portada nav a{text-decoration:none;padding:.5rem 0}.portada nav a:hover{text-decoration:underline}
+.centro{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.75rem;padding:1.5rem var(--margen) 3rem}
+.centro img{width:min(21rem,68vw);height:auto;margin-bottom:.75rem}
+h1{font-size:clamp(3rem,1.8rem + 5vw,6.25rem);line-height:1;letter-spacing:-.02em}
+.centro p{font-size:1.25rem;max-width:36rem}
+.ficha{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--tinta)}
+.ficha>*{padding:1.25rem 1rem;text-decoration:none}
+.ficha>*+*{border-left:1px solid var(--tinta)}
+.ficha a:hover{background:var(--tinta);color:#fff}
+
+section{padding:clamp(4rem,9vw,8rem) var(--margen)}
+h2{font-size:clamp(2.2rem,1.6rem + 2.4vw,3.75rem);letter-spacing:-.015em}
+.motivos{max-width:80rem;margin:auto}
+.motivos>p{color:var(--gris);max-width:38rem;margin-top:1rem}
+.motivos dl{display:grid;grid-template-columns:repeat(2,1fr);gap:3rem clamp(2rem,8vw,8rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.motivos dt{font:500 2rem/1.2 var(--serif)}
+.motivos dd{color:var(--gris);margin-top:.5rem;max-width:32rem}
+
+.laura{background:var(--azul-claro)}
+.laura div{max-width:62rem;margin:auto;text-align:center;display:grid;gap:1.75rem;justify-items:center}
+.laura p{font:400 clamp(1.5rem,1.2rem + 1.4vw,2.25rem)/1.4 var(--serif);text-wrap:balance}
+.laura .pie{font:400 1.125rem/1.6 Karla,sans-serif;color:var(--gris)}
+
+.cita{max-width:80rem;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem clamp(2rem,8vw,8rem)}
+.cita div{display:grid;gap:1.25rem;align-content:start;justify-items:start}
+.cita dt{font:600 1.35rem/1.3 var(--serif)}
+.cita dd{color:var(--gris);margin:.35rem 0 1.6rem}
+
+.llegar{background:var(--tinta);color:#fff;text-align:center}
+.llegar :focus-visible{outline-color:#fff}
+.llegar address{font:400 clamp(1.7rem,1.2rem + 2.4vw,3.25rem)/1.25 var(--serif);margin:1.5rem 0 1rem;text-wrap:balance}
+.llegar p{color:#cdd3e4;margin-bottom:2rem}
+.llegar .boton{background:var(--azul);color:var(--tinta)}.llegar .boton:hover{background:#fff}
+footer{background:var(--tinta);color:#aab1c6;font-size:1rem;text-align:center;padding:0 var(--margen) 2.5rem}
+@media(max-width:46rem){
+ .ficha,.motivos dl,.cita{grid-template-columns:1fr}
+ .motivos dl{gap:2.25rem}
+ .ficha>*{padding:.9rem 1rem}
+ .ficha>*+*{border-left:0;border-top:1px solid var(--tinta)}
+ .portada nav{gap:0 1.25rem;font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

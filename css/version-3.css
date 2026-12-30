@@ -1,0 +1,61 @@
+@font-face{font-family:Anybody;src:url(../fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* La anchura de la letra significa algo: estrecha = contraída o cerrada, ancha = suelta o abierta */
+:root{--oro:#edb234;--negro:#14130f;--blanco:#fff;--ancho:150;--margen:clamp(1.1rem,3vw,3rem);--titulo:Anybody,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--oro);color:var(--negro);font:500 1.15rem/1.5 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:4px solid currentColor;outline-offset:4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:9}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem var(--margen)}
+header img{display:block;width:clamp(11.5rem,20vw,17rem);height:auto}
+header a[href^=tel]{font-weight:700;text-decoration:none;white-space:nowrap;padding:.5rem 0}
+header a[href^=tel]:hover{text-decoration:underline}
+
+.cuerpo{padding:clamp(1rem,2vw,2rem) var(--margen) 0;container-type:inline-size;overflow:hidden}
+h1{font:700 clamp(1.7rem,1.2rem + 1.9vw,3rem)/1.1 var(--titulo);font-stretch:90%;letter-spacing:-.01em;max-width:23em;text-wrap:balance;margin-bottom:.75rem}
+.quien{max-width:34rem;margin-bottom:clamp(1.25rem,2.4vw,2.25rem)}
+.zona{border-top:3px solid var(--negro);padding:.9rem 0 clamp(1.5rem,3vw,2.75rem)}
+.palabra{display:block;white-space:nowrap;font-family:var(--titulo);font-weight:600;font-variation-settings:"wdth" var(--ancho),"wght" 600;font-size:calc(98cqw / var(--r));line-height:.98;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:grab}
+.palabra i{font-style:normal;display:inline-block;will-change:transform}
+.zona p{max-width:34rem;margin-top:.4rem}
+.zona:nth-of-type(even) p{margin-left:auto}
+
+.remate{background:var(--negro);color:var(--oro);padding:clamp(3rem,7vw,6.5rem) var(--margen);container-type:inline-size}
+.remate p{font:700 clamp(1.7rem,1.2rem + 1.9vw,3rem)/1.15 var(--titulo);font-stretch:90%;text-wrap:balance;max-width:20em}
+.numero{display:block;margin-top:1.5rem;font:600 calc(97cqw / var(--r))/1.1 var(--titulo);font-variation-settings:"wdth" var(--ancho),"wght" 600;white-space:nowrap;text-decoration:none;color:var(--blanco)}
+.numero:hover{color:var(--oro)}
+.remate small{display:block;font:500 1.15rem/1.5 "Hanken Grotesk",sans-serif;margin-top:1rem;color:#d8d3c6}
+
+section.b{padding:clamp(3.5rem,8vw,7rem) var(--margen)}
+h2.t{font:700 clamp(1.9rem,1.3rem + 2.6vw,3.75rem)/1.05 var(--titulo);font-stretch:110%;letter-spacing:-.01em;text-wrap:balance}
+.laura{background:var(--blanco);display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem clamp(2rem,7vw,7rem)}
+.laura>div{display:grid;gap:1.25rem;align-content:start}
+.laura p{max-width:36rem}
+.laura dt{font-weight:800}
+.laura dd{margin:.15rem 0 1.4rem;max-width:36rem}
+
+.semana{list-style:none;display:flex;gap:clamp(.3rem,1vw,1rem);margin-top:2rem}
+.semana li{flex:1 1 0;border-top:3px solid var(--negro);padding-top:.5rem;min-width:0}
+.semana li.no{flex:0 0 auto;padding-right:.5rem}
+.semana b{display:block;font:600 clamp(3rem,11vw,10rem)/1 var(--titulo);font-variation-settings:"wdth" 150,"wght" 600}
+.semana .no b{font-variation-settings:"wdth" 50,"wght" 900}
+.horas{margin-top:1rem}
+
+.llegar{background:var(--negro);color:var(--blanco)}
+.llegar address{font:600 clamp(2.1rem,6.4vw,6.5rem)/1.02 var(--titulo);font-stretch:100%;margin-bottom:1.5rem}
+.llegar p{max-width:36rem;margin-bottom:1.75rem}
+.boton{display:inline-block;background:var(--oro);color:var(--negro);font-weight:700;text-decoration:none;padding:1rem 1.5rem}
+.boton:hover{background:#fff}
+footer{background:var(--negro);color:#b9b4a7;padding:0 var(--margen) 2rem;font-size:1rem}
+@media(max-width:46rem){
+ :root{--ancho:100}
+ .palabra,.numero{font-size:calc(98cqw / var(--rm))}
+ .laura{grid-template-columns:1fr}
+ .semana b{font-variation-settings:"wdth" 105,"wght" 600}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
