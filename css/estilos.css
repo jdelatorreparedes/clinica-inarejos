@@ -69,3 +69,4 @@ footer{background:var(--tinta);color:#a9bcb8;font-size:1rem;text-align:center;pa
 .legal dt{color:var(--gris)}
 .legal dd{overflow-wrap:anywhere}
 .legal+footer{padding-top:2.5rem}
+@media(max-width:30rem){.legal dl{grid-template-columns:1fr;gap:0}.legal dd{margin-bottom:.8rem}}
