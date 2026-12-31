@@ -1,6 +1,6 @@
 @font-face{font-family:"Brygada 1918";src:url(../fonts/brygada.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:Karla;src:url(../fonts/karla.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--agua:#3ed2bb;--agua-claro:#dff8f3;--tinta:#101716;--gris:#46524f;--blanco:#fff;--serif:"Brygada 1918",Georgia,serif;--margen:clamp(1.25rem,6vw,6rem)}
+:root{--agua:#74ddc8;--agua-claro:#dff8f3;--tinta:#101716;--gris:#46524f;--blanco:#fff;--serif:"Brygada 1918",Georgia,serif;--margen:clamp(1.25rem,6vw,6rem)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;color-scheme:light;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--blanco);color:var(--tinta);font:400 1.125rem/1.65 Karla,system-ui,sans-serif}
